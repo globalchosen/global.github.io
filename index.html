@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1220">
+  <meta name="description" content="GlobalChosen Solutions — community announcements, plans, and resources.">
+  <title>GlobalChosen Solutions</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=Orbitron:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="cyber.css">
+  <script src="script.js" defer></script>
+</head>
+<body class="landing-page">
+  <header class="topbar wrap">
+    <a class="wordmark" href="index.html"><span class="brand-mark">G</span><span>globalchosen<span class="brand-dot">.</span>solutions</span></a>
+    <a class="top-link" href="#overview">Explore <span aria-hidden="true">↘</span></a>
+  </header>
+
+  <main>
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="live-dot"></span> SECURE CONNECTION // EST. 2024</p>
+        <h1 id="hero-title">Access the<br><span class="glitch" data-text="network.">network.</span></h1>
+        <p class="hero-intro">A decentralized hub for announcements, resources, and community transmissions. Your next connection starts here.</p>
+        <a class="button button-primary hero-cta" href="#overview">Initialize connection <span aria-hidden="true">↘</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="art-core"><span>G</span><span class="core-ring"></span></div>
+        <span class="art-tag tag-top">NODE_01 // ONLINE</span><span class="art-tag tag-bottom">ENCRYPTED CHANNEL</span>
+        <span class="art-cross cross-one">+</span><span class="art-cross cross-two">+</span>
+      </div>
+      <div class="hero-index"><span>01</span><span class="index-line"></span><span>03</span></div>
+    </section>
+
+    <section class="overview wrap" id="overview">
+      <div class="section-heading"><div><p class="eyebrow">&gt; AVAILABLE MODULES</p><h2>Explore the <span>network.</span></h2></div><p>Select a module to browse the latest transmissions.</p></div>
+      <div class="card-grid">
+        <article class="feature-card"><div class="card-top"><span class="card-icon">⌁</span><span class="card-number">MOD_01</span></div><div><h3>Announcements</h3><p>Latest updates from the network.</p></div><span class="card-arrow" aria-hidden="true">↗</span></article>
+        <article class="feature-card"><div class="card-top"><span class="card-icon">▤</span><span class="card-number">MOD_02</span></div><div><h3>Plans</h3><p>Current operations and what comes next.</p></div><span class="card-arrow" aria-hidden="true">↗</span></article>
+        <article class="feature-card card-disabled" aria-label="Showcase, unavailable"><div class="card-top"><span class="card-icon">◇</span><span class="status-pill">LOCKED</span></div><div><h3>Showcase</h3><p>Module offline. Awaiting deployment.</p></div><span class="card-arrow" aria-hidden="true">—</span></article>
+      </div>
+    </section>
+
+  <section class="entry-section wrap"><div class="entry-panel"><div><p class="eyebrow">&gt; AUTHENTICATION REQUIRED</p><h2>Enter the network.</h2><p>Verify your access key to continue to the community node.</p></div><button class="button button-primary" id="open-gate">Enter site <span aria-hidden="true">→</span></button></div></section>
+  </main>
+  <footer class="site-footer wrap"><a class="wordmark footer-brand" href="index.html"><span class="brand-mark">G</span><span>globalchosen<span class="brand-dot">.</span>solutions</span></a><span>© <span data-year></span> GlobalChosen Solutions</span><a href="#overview">Back to top ↑</a></footer>
+
+  <div class="modal-backdrop" id="gate-modal" hidden>
+    <section class="gate-dialog" role="dialog" aria-modal="true" aria-labelledby="gate-title">
+      <button class="modal-close" id="close-gate" aria-label="Close">×</button>
+      <p class="eyebrow">BEFORE YOU CONTINUE</p><h2 id="gate-title">A quick note.</h2>
+      <div class="terms-copy"><p><strong>PLEASE READ:</strong> By entering this site, you agree to follow the community guidelines and applicable terms. Do not copy, redistribute, or republish materials from this site without permission.</p><p>Some resources may reference third-party repositories or content. Those materials remain the property of their respective owners and are shared for educational, non-commercial purposes where permitted. Please respect original licenses and attribution requirements.</p><p>Nothing here grants ownership of third-party work or guarantees immunity from copyright claims. Report content you believe infringes your rights so it can be reviewed.</p></div>
+      <form id="key-form"><label for="secret-key">Secret key</label><div class="key-row"><input id="secret-key" name="key" type="password" autocomplete="off" placeholder="Enter your key" required><button class="button button-primary" type="submit">Enter site <span aria-hidden="true">→</span></button></div><p class="form-error" id="key-error" role="alert" hidden>Incorrect key. Access denied.</p></form>
+      <p class="client-note">This static demo checks the key in your browser. It cannot protect private content on GitHub Pages.</p>
+    </section>
+  </div>
+</body>
+</html>
